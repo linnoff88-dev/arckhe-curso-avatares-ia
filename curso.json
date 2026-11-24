@@ -3,17 +3,17 @@
   "titulo": "Avatares, Lip Sync e Motion Control v6.2",
   "titulo_html": "Rosto, voz <em>e movimento</em>",
   "curso_curto": "Avatares IA v6.2",
-  "kicker": "Avatares IA v6.2 · 4 módulos · 12 aulas",
-  "lead": "Prepare referências, revise uma fala em português e produza testes de avatar, sincronização labial e movimento. Organize uma série com identidade consistente.",
+  "kicker": "Avatares IA v6.2 Â· 4 mÃ³dulos Â· 12 aulas",
+  "lead": "Prepare referÃªncias, revise uma fala em portuguÃªs e produza testes de avatar, sincronizaÃ§Ã£o labial e movimento. Organize uma sÃ©rie com identidade consistente.",
   "imagem_trilha": "assets/img/trilha.webp",
-  "alt_trilha": "Produtora e professor de oficina planejam referências de apresentador.",
-  "rodape": "Avatares IA v6.2 · INEMA.CLUB PRO · <a href=\"landing.html\">sobre o curso</a>",
+  "alt_trilha": "Produtora e professor de oficina planejam referÃªncias de apresentador.",
+  "rodape": "Avatares IA v6.2 Â· ARCKHÉ AI PRO Â· <a href=\"landing.html\">sobre o curso</a>",
   "landing": "landing.html",
   "glossario": true,
   "modulos": [
     {
-      "titulo": "Módulo 1 · Rosto, captura e mensagem",
-      "resumo": "Escolha a identidade, prepare uma gravação limpa e escreva uma fala que cabe no tempo.",
+      "titulo": "MÃ³dulo 1 Â· Rosto, captura e mensagem",
+      "resumo": "Escolha a identidade, prepare uma gravaÃ§Ã£o limpa e escreva uma fala que cabe no tempo.",
       "aulas": [
         1,
         2,
@@ -21,8 +21,8 @@
       ]
     },
     {
-      "titulo": "Módulo 2 · Voz e primeiro apresentador",
-      "resumo": "Prepare áudio em português, entenda clonagem e gere uma fala curta com o avatar escolhido.",
+      "titulo": "MÃ³dulo 2 Â· Voz e primeiro apresentador",
+      "resumo": "Prepare Ã¡udio em portuguÃªs, entenda clonagem e gere uma fala curta com o avatar escolhido.",
       "aulas": [
         4,
         5,
@@ -30,8 +30,8 @@
       ]
     },
     {
-      "titulo": "Módulo 3 · Fala, boca e gesto sob controle",
-      "resumo": "Prepare pedidos literais, teste sincronização e transfira um movimento simples com referência própria.",
+      "titulo": "MÃ³dulo 3 Â· Fala, boca e gesto sob controle",
+      "resumo": "Prepare pedidos literais, teste sincronizaÃ§Ã£o e transfira um movimento simples com referÃªncia prÃ³pria.",
       "aulas": [
         7,
         8,
@@ -39,8 +39,8 @@
       ]
     },
     {
-      "titulo": "Módulo 4 · Personagem consistente e série reutilizável",
-      "resumo": "Fixe a identidade, conheça caminhos de criação e organize uma entrega com evidências de produção.",
+      "titulo": "MÃ³dulo 4 Â· Personagem consistente e sÃ©rie reutilizÃ¡vel",
+      "resumo": "Fixe a identidade, conheÃ§a caminhos de criaÃ§Ã£o e organize uma entrega com evidÃªncias de produÃ§Ã£o.",
       "aulas": [
         10,
         11,

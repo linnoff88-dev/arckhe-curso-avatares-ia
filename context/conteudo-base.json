@@ -4,193 +4,193 @@
   "modules": [
     {
       "title": "Rosto, captura e mensagem",
-      "promise": "Escolha a identidade, prepare uma gravação limpa e escreva uma fala que cabe no tempo.",
+      "promise": "Escolha a identidade, prepare uma gravaÃ§Ã£o limpa e escreva uma fala que cabe no tempo.",
       "topics": [
         {
-          "title": "Avatar representa alguém numa cena",
-          "concept": "Avatar é uma representação visual usada como apresentador ou personagem. Pode partir de uma foto, de uma pessoa gravada ou de um personagem inventado. Um gêmeo digital usa material de uma pessoa real. Um personagem fictício precisa de uma aparência consistente, mas não representa uma experiência vivida.",
-          "why": "Na Oficina Clara, Otávio quer explicar uma técnica com sua própria identidade. Bia também planeja Nina, uma apresentadora fictícia. Esses caminhos não devem se misturar. Uma personagem inventada pode apresentar uma informação, mas não deve receber uma história real que nunca viveu.",
-          "practice": "Escreva quem aparece, qual mensagem entrega e como será identificado.",
-          "caution": "Use sua própria imagem ou autorização verificável. A pessoa real deve realizar as confirmações exigidas pela ferramenta."
+          "title": "Avatar representa alguÃ©m numa cena",
+          "concept": "Avatar Ã© uma representaÃ§Ã£o visual usada como apresentador ou personagem. Pode partir de uma foto, de uma pessoa gravada ou de um personagem inventado. Um gÃªmeo digital usa material de uma pessoa real. Um personagem fictÃ­cio precisa de uma aparÃªncia consistente, mas nÃ£o representa uma experiÃªncia vivida.",
+          "why": "Na Oficina Clara, OtÃ¡vio quer explicar uma tÃ©cnica com sua prÃ³pria identidade. Bia tambÃ©m planeja Nina, uma apresentadora fictÃ­cia. Esses caminhos nÃ£o devem se misturar. Uma personagem inventada pode apresentar uma informaÃ§Ã£o, mas nÃ£o deve receber uma histÃ³ria real que nunca viveu.",
+          "practice": "Escreva quem aparece, qual mensagem entrega e como serÃ¡ identificado.",
+          "caution": "Use sua prÃ³pria imagem ou autorizaÃ§Ã£o verificÃ¡vel. A pessoa real deve realizar as confirmaÃ§Ãµes exigidas pela ferramenta."
         },
         {
-          "title": "Três entradas, três critérios",
-          "concept": "Rosto define a aparência, voz fornece a fala e movimento orienta a atuação. Um recurso pode combinar essas partes, mas cada uma precisa ser revisada. No HeyGen, os nomes III, IV e V identificam gerações do sistema; a conta mostra quais combinam com seu tipo de avatar.",
-          "why": "Não escolha apenas pelo número maior. Confira a entrada exigida e o custo mostrado. Um caminho que aceita foto não implica que aceite uma referência completa de atuação. Registre o recurso usado para conseguir repetir o teste depois. Teto é custo por tentativa vezes número máximo. Exemplo fictício: 10 créditos por tentativa, até três tentativas, resultam em teto de 30 créditos.",
-          "practice": "Liste imagem, áudio e vídeo disponíveis, com origem e objetivo de cada um.",
+          "title": "TrÃªs entradas, trÃªs critÃ©rios",
+          "concept": "Rosto define a aparÃªncia, voz fornece a fala e movimento orienta a atuaÃ§Ã£o. Um recurso pode combinar essas partes, mas cada uma precisa ser revisada. No HeyGen, os nomes III, IV e V identificam geraÃ§Ãµes do sistema; a conta mostra quais combinam com seu tipo de avatar.",
+          "why": "NÃ£o escolha apenas pelo nÃºmero maior. Confira a entrada exigida e o custo mostrado. Um caminho que aceita foto nÃ£o implica que aceite uma referÃªncia completa de atuaÃ§Ã£o. Registre o recurso usado para conseguir repetir o teste depois. Teto Ã© custo por tentativa vezes nÃºmero mÃ¡ximo. Exemplo fictÃ­cio: 10 crÃ©ditos por tentativa, atÃ© trÃªs tentativas, resultam em teto de 30 crÃ©ditos.",
+          "practice": "Liste imagem, Ã¡udio e vÃ­deo disponÃ­veis, com origem e objetivo de cada um.",
           "caution": "Guias de ferramentas mudam e podem divergir; confira o modo exibido antes de investir em um lote."
         },
         {
-          "title": "Luz, enquadramento e apoio vêm primeiro",
-          "concept": "Apoie o celular em tripé ou apoio firme e deixe a lente próxima da altura dos olhos. Use luz suave diante de você ou um pouco ao lado. Evite uma janela forte atrás da cabeça. Limpe a lente, olhe para ela e mantenha a boca descoberta. Faça um teste curto antes da gravação principal.",
-          "why": "Para meio corpo, deixe cabeça e mãos dentro do quadro durante o gesto. Para corpo inteiro, inclua também os pés. A foto usada depois deve combinar com esse enquadramento. Não mude de lugar durante o teste inicial.",
-          "practice": "Grave dez segundos e confira luz, foco e partes visíveis.",
-          "caution": "Se o celular apoiar em livros, confira estabilidade antes de gravar; a referência não deve oscilar."
+          "title": "Luz, enquadramento e apoio vÃªm primeiro",
+          "concept": "Apoie o celular em tripÃ© ou apoio firme e deixe a lente prÃ³xima da altura dos olhos. Use luz suave diante de vocÃª ou um pouco ao lado. Evite uma janela forte atrÃ¡s da cabeÃ§a. Limpe a lente, olhe para ela e mantenha a boca descoberta. FaÃ§a um teste curto antes da gravaÃ§Ã£o principal.",
+          "why": "Para meio corpo, deixe cabeÃ§a e mÃ£os dentro do quadro durante o gesto. Para corpo inteiro, inclua tambÃ©m os pÃ©s. A foto usada depois deve combinar com esse enquadramento. NÃ£o mude de lugar durante o teste inicial.",
+          "practice": "Grave dez segundos e confira luz, foco e partes visÃ­veis.",
+          "caution": "Se o celular apoiar em livros, confira estabilidade antes de gravar; a referÃªncia nÃ£o deve oscilar."
         },
         {
           "title": "O arquivo deve servir ao caminho escolhido",
-          "concept": "Uma captura para gêmeo digital pode pedir fala e expressividade. Uma referência de movimento pede um plano contínuo e gesto legível. Confira as exigências do recurso antes da gravação final. Não suponha que um único arquivo atende todos os modos.",
-          "why": "No HeyGen, a criação de gêmeo digital inclui uma confirmação da pessoa representada. Siga o texto e o processo apresentados pela plataforma. Uma autorização escrita externa não substitui essa etapa. Guarde os arquivos originais separados das versões editadas.",
-          "practice": "Continuação: grave a duração e o tipo de material exigidos pelo caminho escolhido.",
-          "caution": "Não use uma geração de avatar para simular a confirmação de uma pessoa real."
+          "concept": "Uma captura para gÃªmeo digital pode pedir fala e expressividade. Uma referÃªncia de movimento pede um plano contÃ­nuo e gesto legÃ­vel. Confira as exigÃªncias do recurso antes da gravaÃ§Ã£o final. NÃ£o suponha que um Ãºnico arquivo atende todos os modos.",
+          "why": "No HeyGen, a criaÃ§Ã£o de gÃªmeo digital inclui uma confirmaÃ§Ã£o da pessoa representada. Siga o texto e o processo apresentados pela plataforma. Uma autorizaÃ§Ã£o escrita externa nÃ£o substitui essa etapa. Guarde os arquivos originais separados das versÃµes editadas.",
+          "practice": "ContinuaÃ§Ã£o: grave a duraÃ§Ã£o e o tipo de material exigidos pelo caminho escolhido.",
+          "caution": "NÃ£o use uma geraÃ§Ã£o de avatar para simular a confirmaÃ§Ã£o de uma pessoa real."
         },
         {
-          "title": "Uma fala, uma função",
-          "concept": "Escolha uma única função: apresentar, explicar um passo, responder uma dúvida ou convidar a continuar. Use frases curtas com palavras que você realmente diria. Escreva números como quer ouvi-los. Leia nomes em voz alta para descobrir pronúncias ambíguas.",
-          "why": "Para Oficina Clara: Hoje vamos escolher um pincel. Observe o formato da ponta antes de começar. Essa fala orienta uma ação simples. Ela não precisa contar a história da oficina nem fazer uma promessa de resultado.",
-          "practice": "Escreva uma mensagem e retire tudo que não ajuda sua função principal.",
-          "caution": "Não prometa um tempo de fala apenas contando palavras; grave um ensaio e meça."
+          "title": "Uma fala, uma funÃ§Ã£o",
+          "concept": "Escolha uma Ãºnica funÃ§Ã£o: apresentar, explicar um passo, responder uma dÃºvida ou convidar a continuar. Use frases curtas com palavras que vocÃª realmente diria. Escreva nÃºmeros como quer ouvi-los. Leia nomes em voz alta para descobrir pronÃºncias ambÃ­guas.",
+          "why": "Para Oficina Clara: Hoje vamos escolher um pincel. Observe o formato da ponta antes de comeÃ§ar. Essa fala orienta uma aÃ§Ã£o simples. Ela nÃ£o precisa contar a histÃ³ria da oficina nem fazer uma promessa de resultado.",
+          "practice": "Escreva uma mensagem e retire tudo que nÃ£o ajuda sua funÃ§Ã£o principal.",
+          "caution": "NÃ£o prometa um tempo de fala apenas contando palavras; grave um ensaio e meÃ§a."
         },
         {
-          "title": "A pausa pertence à mensagem",
-          "concept": "Grave no aplicativo Gravador do celular e ouça e confira o tempo exibido no Gravador. Se passar de quinze segundos, corte uma ideia. Se ficar curto demais, deixe uma pausa natural em vez de encher com adjetivos. Separe o texto falado das instruções de atuação, que pertencem a outro campo.",
-          "why": "Um sorriso discreto é uma orientação de atuação, não uma frase para o avatar pronunciar. Se você inserir instruções no texto falado, a voz pode lê-las literalmente. Revise o áudio antes de gastar com a animação.",
-          "practice": "Crie versões de apresentação, dica e convite, usando a mesma voz para comparar.",
-          "caution": "Não acelere tanto que as palavras se tornem difíceis de entender."
+          "title": "A pausa pertence Ã  mensagem",
+          "concept": "Grave no aplicativo Gravador do celular e ouÃ§a e confira o tempo exibido no Gravador. Se passar de quinze segundos, corte uma ideia. Se ficar curto demais, deixe uma pausa natural em vez de encher com adjetivos. Separe o texto falado das instruÃ§Ãµes de atuaÃ§Ã£o, que pertencem a outro campo.",
+          "why": "Um sorriso discreto Ã© uma orientaÃ§Ã£o de atuaÃ§Ã£o, nÃ£o uma frase para o avatar pronunciar. Se vocÃª inserir instruÃ§Ãµes no texto falado, a voz pode lÃª-las literalmente. Revise o Ã¡udio antes de gastar com a animaÃ§Ã£o.",
+          "practice": "Crie versÃµes de apresentaÃ§Ã£o, dica e convite, usando a mesma voz para comparar.",
+          "caution": "NÃ£o acelere tanto que as palavras se tornem difÃ­ceis de entender."
         }
       ]
     },
     {
       "title": "Voz e primeiro apresentador",
-      "promise": "Prepare áudio em português, entenda clonagem e gere uma fala curta com o avatar escolhido.",
+      "promise": "Prepare Ã¡udio em portuguÃªs, entenda clonagem e gere uma fala curta com o avatar escolhido.",
       "topics": [
         {
-          "title": "Texto para fala transforma escrita em áudio",
-          "concept": "Texto para fala é um recurso que lê uma mensagem usando uma voz escolhida. No ElevenLabs, abra Text to Speech, cole sua fala e selecione voz e modelo compatíveis com português. Confira o custo antes de gerar. Ouça a saída inteira e baixe o arquivo aprovado.",
-          "why": "A escolha deve combinar com a finalidade. Para ensinar uma técnica, clareza e pausas ajudam mais que uma atuação exagerada. Não presuma sotaque brasileiro pelo idioma da página. Ouça nomes, números e palavras do seu tema.",
-          "practice": "Compare a mesma frase em duas vozes disponíveis, dentro do teto de uso.",
-          "caution": "Não reutilize uma amostra pública como se tivesse gravado a pessoa que a voz lembra."
+          "title": "Texto para fala transforma escrita em Ã¡udio",
+          "concept": "Texto para fala Ã© um recurso que lÃª uma mensagem usando uma voz escolhida. No ElevenLabs, abra Text to Speech, cole sua fala e selecione voz e modelo compatÃ­veis com portuguÃªs. Confira o custo antes de gerar. OuÃ§a a saÃ­da inteira e baixe o arquivo aprovado.",
+          "why": "A escolha deve combinar com a finalidade. Para ensinar uma tÃ©cnica, clareza e pausas ajudam mais que uma atuaÃ§Ã£o exagerada. NÃ£o presuma sotaque brasileiro pelo idioma da pÃ¡gina. OuÃ§a nomes, nÃºmeros e palavras do seu tema.",
+          "practice": "Compare a mesma frase em duas vozes disponÃ­veis, dentro do teto de uso.",
+          "caution": "NÃ£o reutilize uma amostra pÃºblica como se tivesse gravado a pessoa que a voz lembra."
         },
         {
-          "title": "Revisão em três passagens",
-          "concept": "Primeiro confira as palavras: faltou alguma, apareceu outra, o nome foi pronunciado corretamente? Depois avalie ritmo e pausas. Por fim, ouça no celular, em volume confortável, para perceber ruído e cortes. Anote o trecho que precisa mudar antes de gerar de novo.",
-          "why": "Guarde texto, voz e configuração junto do áudio. Se a oficina oferece acesso ao INEMAVOX, ela pode ser uma alternativa supervisionada. Confirme o acesso e a voz cadastrada com o responsável. O curso não presume que esse serviço local esteja disponível na internet.",
-          "practice": "Teste uma alteração de pontuação ou uma frase mais curta e compare os dois arquivos.",
-          "caution": "Um nome de voz não garante que outro serviço tenha a mesma identidade ou configuração."
+          "title": "RevisÃ£o em trÃªs passagens",
+          "concept": "Primeiro confira as palavras: faltou alguma, apareceu outra, o nome foi pronunciado corretamente? Depois avalie ritmo e pausas. Por fim, ouÃ§a no celular, em volume confortÃ¡vel, para perceber ruÃ­do e cortes. Anote o trecho que precisa mudar antes de gerar de novo.",
+          "why": "Guarde texto, voz e configuraÃ§Ã£o junto do Ã¡udio. Se a oficina oferece acesso ao ARCKHÉVOX, ela pode ser uma alternativa supervisionada. Confirme o acesso e a voz cadastrada com o responsÃ¡vel. O curso nÃ£o presume que esse serviÃ§o local esteja disponÃ­vel na internet.",
+          "practice": "Teste uma alteraÃ§Ã£o de pontuaÃ§Ã£o ou uma frase mais curta e compare os dois arquivos.",
+          "caution": "Um nome de voz nÃ£o garante que outro serviÃ§o tenha a mesma identidade ou configuraÃ§Ã£o."
         },
         {
-          "title": "Clone é uma aproximação de características vocais",
-          "concept": "Clonagem usa uma gravação para aproximar timbre, ritmo e pronúncia. Grave sua própria voz num local silencioso, sem música ou outras pessoas falando. Mantenha distância estável do microfone e evite sons estourados. Ouça com atenção antes de enviar. Se a voz chiar ou ficar áspera nos trechos fortes, afaste um pouco o microfone ou fale mais baixo. Regrave e compare.",
-          "why": "No ElevenLabs, o fluxo de clonagem instantânea permite gravar ou enviar áudio e confirmar os direitos sobre a voz. O recurso profissional tem verificação específica do titular. Não trate os dois processos como equivalentes. Para este exercício, use somente sua própria voz.",
-          "practice": "Confira a duração e os formatos exigidos na tela antes de produzir a gravação final.",
-          "caution": "Um clone não comprova que a pessoa pronunciou a nova mensagem; identifique a fala sintética quando isso for relevante ao contexto."
+          "title": "Clone Ã© uma aproximaÃ§Ã£o de caracterÃ­sticas vocais",
+          "concept": "Clonagem usa uma gravaÃ§Ã£o para aproximar timbre, ritmo e pronÃºncia. Grave sua prÃ³pria voz num local silencioso, sem mÃºsica ou outras pessoas falando. Mantenha distÃ¢ncia estÃ¡vel do microfone e evite sons estourados. OuÃ§a com atenÃ§Ã£o antes de enviar. Se a voz chiar ou ficar Ã¡spera nos trechos fortes, afaste um pouco o microfone ou fale mais baixo. Regrave e compare.",
+          "why": "No ElevenLabs, o fluxo de clonagem instantÃ¢nea permite gravar ou enviar Ã¡udio e confirmar os direitos sobre a voz. O recurso profissional tem verificaÃ§Ã£o especÃ­fica do titular. NÃ£o trate os dois processos como equivalentes. Para este exercÃ­cio, use somente sua prÃ³pria voz.",
+          "practice": "Confira a duraÃ§Ã£o e os formatos exigidos na tela antes de produzir a gravaÃ§Ã£o final.",
+          "caution": "Um clone nÃ£o comprova que a pessoa pronunciou a nova mensagem; identifique a fala sintÃ©tica quando isso for relevante ao contexto."
         },
         {
-          "title": "Teste a semelhança sem confundir sotaque e identidade",
-          "concept": "Depois de criar um clone, use uma frase diferente da gravação de referência. Compare se a voz é reconhecível, clara e natural. Uma mudança de sotaque ou emoção pode diminuir a semelhança. Guarde o áudio original para fazer uma comparação direta.",
-          "why": "Outros serviços, como MiniMax, também oferecem clonagem. Os requisitos e controles devem ser consultados neles; uma receita não se transfere automaticamente. A alternativa mais simples continua sendo gravar sua própria narração, quando isso atende ao vídeo.",
-          "practice": "Continuação: crie o clone pelo fluxo disponível, gere uma frase nova e compare com a sua voz real.",
-          "caution": "Não marque clonagem como concluída por ter gravado apenas a amostra."
+          "title": "Teste a semelhanÃ§a sem confundir sotaque e identidade",
+          "concept": "Depois de criar um clone, use uma frase diferente da gravaÃ§Ã£o de referÃªncia. Compare se a voz Ã© reconhecÃ­vel, clara e natural. Uma mudanÃ§a de sotaque ou emoÃ§Ã£o pode diminuir a semelhanÃ§a. Guarde o Ã¡udio original para fazer uma comparaÃ§Ã£o direta.",
+          "why": "Outros serviÃ§os, como MiniMax, tambÃ©m oferecem clonagem. Os requisitos e controles devem ser consultados neles; uma receita nÃ£o se transfere automaticamente. A alternativa mais simples continua sendo gravar sua prÃ³pria narraÃ§Ã£o, quando isso atende ao vÃ­deo.",
+          "practice": "ContinuaÃ§Ã£o: crie o clone pelo fluxo disponÃ­vel, gere uma frase nova e compare com a sua voz real.",
+          "caution": "NÃ£o marque clonagem como concluÃ­da por ter gravado apenas a amostra."
         },
         {
           "title": "Escolha o avatar dentro do recurso correto",
-          "concept": "No HeyGen, use Avatars para criar ou selecionar seu apresentador. Para foto, siga o caminho Photo Avatar; para sua versão baseada em vídeo, siga Clone a Real Person e a confirmação exigida. Confira o tipo de visual e os sistemas compatíveis na conta atual.",
-          "why": "Os guias de HeyGen usam caminhos diferentes conforme o recurso. Alguns descrevem Single Scene, outros AI Studio. Escolha o modo de apresentação disponível e registre o nome. Não suponha que todos os avatares aceitam o mesmo sistema III, IV ou V.",
-          "practice": "Continuação prévia: finalize a criação do avatar antes de iniciar a geração da fala.",
-          "caution": "Uma foto adicionada apenas aos arquivos da cena não equivale a um avatar com sincronização labial."
+          "concept": "No HeyGen, use Avatars para criar ou selecionar seu apresentador. Para foto, siga o caminho Photo Avatar; para sua versÃ£o baseada em vÃ­deo, siga Clone a Real Person e a confirmaÃ§Ã£o exigida. Confira o tipo de visual e os sistemas compatÃ­veis na conta atual.",
+          "why": "Os guias de HeyGen usam caminhos diferentes conforme o recurso. Alguns descrevem Single Scene, outros AI Studio. Escolha o modo de apresentaÃ§Ã£o disponÃ­vel e registre o nome. NÃ£o suponha que todos os avatares aceitam o mesmo sistema III, IV ou V.",
+          "practice": "ContinuaÃ§Ã£o prÃ©via: finalize a criaÃ§Ã£o do avatar antes de iniciar a geraÃ§Ã£o da fala.",
+          "caution": "Uma foto adicionada apenas aos arquivos da cena nÃ£o equivale a um avatar com sincronizaÃ§Ã£o labial."
         },
         {
-          "title": "Voz aprovada entra antes da geração",
-          "concept": "No projeto de apresentação, selecione o avatar e carregue o áudio conferido, pela opção de carregar arquivo de áudio, quando disponível. Se usar texto e voz do próprio serviço, ouça a prévia. Escolha formato e atuação simples. Confira duração e custo antes de gerar.",
-          "why": "Quando o arquivo terminar, assista inteiro. Compare palavras, boca, olhos e mãos. Uma prévia sonora não confirma o movimento final. Baixe a versão aprovada e guarde a configuração. Se o rosto deformar ou a fala cortar, registre o ponto antes de repetir.",
-          "practice": "Repita somente o trecho que falhou, com uma mudança de cada vez e dentro do teto.",
-          "caution": "Sem avatar pronto ou acesso ao modo, mantenha a produção pendente; não entregue a foto como vídeo falado."
+          "title": "Voz aprovada entra antes da geraÃ§Ã£o",
+          "concept": "No projeto de apresentaÃ§Ã£o, selecione o avatar e carregue o Ã¡udio conferido, pela opÃ§Ã£o de carregar arquivo de Ã¡udio, quando disponÃ­vel. Se usar texto e voz do prÃ³prio serviÃ§o, ouÃ§a a prÃ©via. Escolha formato e atuaÃ§Ã£o simples. Confira duraÃ§Ã£o e custo antes de gerar.",
+          "why": "Quando o arquivo terminar, assista inteiro. Compare palavras, boca, olhos e mÃ£os. Uma prÃ©via sonora nÃ£o confirma o movimento final. Baixe a versÃ£o aprovada e guarde a configuraÃ§Ã£o. Se o rosto deformar ou a fala cortar, registre o ponto antes de repetir.",
+          "practice": "Repita somente o trecho que falhou, com uma mudanÃ§a de cada vez e dentro do teto.",
+          "caution": "Sem avatar pronto ou acesso ao modo, mantenha a produÃ§Ã£o pendente; nÃ£o entregue a foto como vÃ­deo falado."
         }
       ]
     },
     {
       "title": "Fala, boca e gesto sob controle",
-      "promise": "Prepare pedidos literais, teste sincronização e transfira um movimento simples com referência própria.",
+      "promise": "Prepare pedidos literais, teste sincronizaÃ§Ã£o e transfira um movimento simples com referÃªncia prÃ³pria.",
       "topics": [
         {
           "title": "Texto falado precisa estar delimitado",
-          "concept": "Separe cena, fala exata e atuação. Para um apresentador frontal, peça câmera parada, boca visível e uma frase curta em português. Use aspas para delimitar o que será dito, quando o modo aceita fala no pedido. Isso facilita a revisão, mas não obriga o gerador a reproduzir cada palavra.",
-          "why": "O curso oferece cinco funções: saudação, dica, explicação, resposta e convite. Escolha uma por teste. Pedir todas numa geração curta mistura objetivos e dificulta descobrir o que falhou. Confira o áudio produzido, sem presumir que ele segue o texto.",
+          "concept": "Separe cena, fala exata e atuaÃ§Ã£o. Para um apresentador frontal, peÃ§a cÃ¢mera parada, boca visÃ­vel e uma frase curta em portuguÃªs. Use aspas para delimitar o que serÃ¡ dito, quando o modo aceita fala no pedido. Isso facilita a revisÃ£o, mas nÃ£o obriga o gerador a reproduzir cada palavra.",
+          "why": "O curso oferece cinco funÃ§Ãµes: saudaÃ§Ã£o, dica, explicaÃ§Ã£o, resposta e convite. Escolha uma por teste. Pedir todas numa geraÃ§Ã£o curta mistura objetivos e dificulta descobrir o que falhou. Confira o Ã¡udio produzido, sem presumir que ele segue o texto.",
           "practice": "Adapte as cinco falas da ficha ao seu assunto e ensaie a escolhida.",
-          "caution": "Um pedido literal não transforma um modo sem áudio em gerador de fala."
+          "caution": "Um pedido literal nÃ£o transforma um modo sem Ã¡udio em gerador de fala."
         },
         {
-          "title": "Escolha a ferramenta pelo controle necessário",
-          "concept": "Kling oferece caminhos de áudio nativo, avatar e sincronização posterior, conforme modo e conta. Grok Imagine também cria vídeo com áudio em configurações compatíveis. Um recurso documentado para integração entre programas pode diferir do aplicativo. Confira o que sua tela realmente aceita.",
-          "why": "Quando precisa usar um arquivo de voz aprovado, escolha um fluxo que aceite esse áudio, como um modo de avatar compatível. Se a fala precisa apenas explorar uma ideia, um teste de geração nativa pode servir. Não apresente tentativa exploratória como locução final.",
-          "practice": "Continuação: teste uma fala no recurso disponível e transcreva o que realmente ouviu.",
-          "caution": "Não prometa português ou envio de áudio próprio em todos os modos; confirme antes de gerar."
+          "title": "Escolha a ferramenta pelo controle necessÃ¡rio",
+          "concept": "Kling oferece caminhos de Ã¡udio nativo, avatar e sincronizaÃ§Ã£o posterior, conforme modo e conta. Grok Imagine tambÃ©m cria vÃ­deo com Ã¡udio em configuraÃ§Ãµes compatÃ­veis. Um recurso documentado para integraÃ§Ã£o entre programas pode diferir do aplicativo. Confira o que sua tela realmente aceita.",
+          "why": "Quando precisa usar um arquivo de voz aprovado, escolha um fluxo que aceite esse Ã¡udio, como um modo de avatar compatÃ­vel. Se a fala precisa apenas explorar uma ideia, um teste de geraÃ§Ã£o nativa pode servir. NÃ£o apresente tentativa exploratÃ³ria como locuÃ§Ã£o final.",
+          "practice": "ContinuaÃ§Ã£o: teste uma fala no recurso disponÃ­vel e transcreva o que realmente ouviu.",
+          "caution": "NÃ£o prometa portuguÃªs ou envio de Ã¡udio prÃ³prio em todos os modos; confirme antes de gerar."
         },
         {
-          "title": "Imagem e áudio formam um caminho de avatar",
-          "concept": "No recurso Kling Avatar, selecione uma imagem própria ou da sua personagem e adicione o áudio aprovado. O guia Avatar 2.0 também permite orientar expressão e atuação. Comece com um gesto discreto e rosto desobstruído. Confira o custo e gere uma tentativa curta.",
-          "why": "Esse caminho parte de imagem e áudio. O recurso separado de Lip Sync pode começar de um vídeo já existente e ajustar a boca à fala. Se a conta oferecer esse segundo fluxo, forneça também o clipe com rosto visível. Registre qual operação executou.",
-          "practice": "Continuação: compare uma saída de Avatar com um teste de Lip Sync, se os dois estiverem disponíveis no seu teto.",
-          "caution": "Não chame imagem mais áudio de edição de um vídeo anterior quando nenhum vídeo foi fornecido."
+          "title": "Imagem e Ã¡udio formam um caminho de avatar",
+          "concept": "No recurso Kling Avatar, selecione uma imagem prÃ³pria ou da sua personagem e adicione o Ã¡udio aprovado. O guia Avatar 2.0 tambÃ©m permite orientar expressÃ£o e atuaÃ§Ã£o. Comece com um gesto discreto e rosto desobstruÃ­do. Confira o custo e gere uma tentativa curta.",
+          "why": "Esse caminho parte de imagem e Ã¡udio. O recurso separado de Lip Sync pode comeÃ§ar de um vÃ­deo jÃ¡ existente e ajustar a boca Ã  fala. Se a conta oferecer esse segundo fluxo, forneÃ§a tambÃ©m o clipe com rosto visÃ­vel. Registre qual operaÃ§Ã£o executou.",
+          "practice": "ContinuaÃ§Ã£o: compare uma saÃ­da de Avatar com um teste de Lip Sync, se os dois estiverem disponÃ­veis no seu teto.",
+          "caution": "NÃ£o chame imagem mais Ã¡udio de ediÃ§Ã£o de um vÃ­deo anterior quando nenhum vÃ­deo foi fornecido."
         },
         {
-          "title": "Ouça, observe e depois combine",
-          "concept": "Ouça sem olhar para conferir as palavras. Depois observe rosto, dentes e bordas da boca. Por fim, acompanhe som e imagem juntos. Procure atrasos perceptíveis, fim de frase cortado ou boca falando no silêncio. Registre o instante do problema.",
-          "why": "Uma fala com pausa clara facilita essa inspeção. Não espere uma forma fixa da boca para cada letra isolada: o movimento depende dos sons vizinhos. O objetivo inicial é perceber desencaixes evidentes e decidir se a peça pode ser usada.",
-          "practice": "Teste a abertura de poucos segundos com avatar e continue com imagens de apoio, quando isso servir à mensagem.",
-          "caution": "Usar avatar só na abertura reduz o trecho a revisar, mas não corrige uma sincronia ruim automaticamente."
+          "title": "OuÃ§a, observe e depois combine",
+          "concept": "OuÃ§a sem olhar para conferir as palavras. Depois observe rosto, dentes e bordas da boca. Por fim, acompanhe som e imagem juntos. Procure atrasos perceptÃ­veis, fim de frase cortado ou boca falando no silÃªncio. Registre o instante do problema.",
+          "why": "Uma fala com pausa clara facilita essa inspeÃ§Ã£o. NÃ£o espere uma forma fixa da boca para cada letra isolada: o movimento depende dos sons vizinhos. O objetivo inicial Ã© perceber desencaixes evidentes e decidir se a peÃ§a pode ser usada.",
+          "practice": "Teste a abertura de poucos segundos com avatar e continue com imagens de apoio, quando isso servir Ã  mensagem.",
+          "caution": "Usar avatar sÃ³ na abertura reduz o trecho a revisar, mas nÃ£o corrige uma sincronia ruim automaticamente."
         },
         {
-          "title": "Uma pessoa, um gesto, câmera estável",
-          "concept": "Grave você mesmo fazendo um aceno curto, com o celular apoiado em tripé. Mantenha uma pessoa visível, sem cortes e sem movimentar a câmera. Use velocidade moderada. Deixe espaço para a mão durante todo o gesto. Separe uma imagem própria ou inventada com enquadramento compatível.",
-          "why": "Meio corpo combina com meio corpo; corpo inteiro combina com corpo inteiro. A foto também precisa ter espaço para a ação. Uma mão em repouso sob o queixo não comprova que o quadro comporta um aceno alto. Planeje essa margem antes de enviar.",
-          "practice": "Regrave o gesto da aula 2 se a mão sair do quadro ou se houver movimento de câmera.",
-          "caution": "Use gravação própria ou autorizada; não copie a atuação de uma pessoa sem permissão."
+          "title": "Uma pessoa, um gesto, cÃ¢mera estÃ¡vel",
+          "concept": "Grave vocÃª mesmo fazendo um aceno curto, com o celular apoiado em tripÃ©. Mantenha uma pessoa visÃ­vel, sem cortes e sem movimentar a cÃ¢mera. Use velocidade moderada. Deixe espaÃ§o para a mÃ£o durante todo o gesto. Separe uma imagem prÃ³pria ou inventada com enquadramento compatÃ­vel.",
+          "why": "Meio corpo combina com meio corpo; corpo inteiro combina com corpo inteiro. A foto tambÃ©m precisa ter espaÃ§o para a aÃ§Ã£o. Uma mÃ£o em repouso sob o queixo nÃ£o comprova que o quadro comporta um aceno alto. Planeje essa margem antes de enviar.",
+          "practice": "Regrave o gesto da aula 2 se a mÃ£o sair do quadro ou se houver movimento de cÃ¢mera.",
+          "caution": "Use gravaÃ§Ã£o prÃ³pria ou autorizada; nÃ£o copie a atuaÃ§Ã£o de uma pessoa sem permissÃ£o."
         },
         {
           "title": "Confira gesto e identidade separadamente",
-          "concept": "Em Motion Control, carregue vídeo de ação e imagem do personagem nos campos correspondentes. Confira qual referência guia a orientação da pessoa. Essa orientação não é a proporção vertical ou horizontal do arquivo. Quando houver vínculo facial, ele ajuda a orientar o rosto; roupa e acessórios exigem revisão própria.",
-          "why": "Gere uma tentativa curta dentro do teto. Assista ao gesto inteiro e observe mãos, rosto, roupa e fundo. Se só parte da ação foi transferida, anote a diferença. Uma expressão parecida não comprova que o movimento completo foi preservado.",
-          "practice": "Continuação: ajuste apenas enquadramento ou amplitude do gesto e compare com o primeiro teste.",
-          "caution": "Não suponha que controle de movimento também executou sincronização labial; revise a fala por um fluxo apropriado."
+          "concept": "Em Motion Control, carregue vÃ­deo de aÃ§Ã£o e imagem do personagem nos campos correspondentes. Confira qual referÃªncia guia a orientaÃ§Ã£o da pessoa. Essa orientaÃ§Ã£o nÃ£o Ã© a proporÃ§Ã£o vertical ou horizontal do arquivo. Quando houver vÃ­nculo facial, ele ajuda a orientar o rosto; roupa e acessÃ³rios exigem revisÃ£o prÃ³pria.",
+          "why": "Gere uma tentativa curta dentro do teto. Assista ao gesto inteiro e observe mÃ£os, rosto, roupa e fundo. Se sÃ³ parte da aÃ§Ã£o foi transferida, anote a diferenÃ§a. Uma expressÃ£o parecida nÃ£o comprova que o movimento completo foi preservado.",
+          "practice": "ContinuaÃ§Ã£o: ajuste apenas enquadramento ou amplitude do gesto e compare com o primeiro teste.",
+          "caution": "NÃ£o suponha que controle de movimento tambÃ©m executou sincronizaÃ§Ã£o labial; revise a fala por um fluxo apropriado."
         }
       ]
     },
     {
-      "title": "Personagem consistente e série reutilizável",
-      "promise": "Fixe a identidade, conheça caminhos de criação e organize uma entrega com evidências de produção.",
+      "title": "Personagem consistente e sÃ©rie reutilizÃ¡vel",
+      "promise": "Fixe a identidade, conheÃ§a caminhos de criaÃ§Ã£o e organize uma entrega com evidÃªncias de produÃ§Ã£o.",
       "topics": [
         {
-          "title": "A ficha fixa o que o público reconhece",
-          "concept": "Defina nome de trabalho, função, aparência, voz e modo de falar. Para Nina: apresentadora virtual de oficina, cabelo curto cacheado com mecha cinza, casaco ferrugem e fala calma. Separe isso do contexto, como bancada, assunto e gesto. A história da personagem deve servir ao conteúdo, sem inventar credenciais reais.",
-          "why": "O chamado prompt mestre é apenas um texto-base reutilizável. Ele ajuda a lembrar decisões, mas não garante o mesmo rosto. Guarde também uma imagem de referência aprovada. Compare olhos, nariz, cabelo e roupa ao revisar variações.",
-          "practice": "Monte uma ficha curta com cinco características fixas e três que podem variar.",
-          "caution": "Não use o texto-base como prova de consistência; as imagens precisam ser comparadas."
+          "title": "A ficha fixa o que o pÃºblico reconhece",
+          "concept": "Defina nome de trabalho, funÃ§Ã£o, aparÃªncia, voz e modo de falar. Para Nina: apresentadora virtual de oficina, cabelo curto cacheado com mecha cinza, casaco ferrugem e fala calma. Separe isso do contexto, como bancada, assunto e gesto. A histÃ³ria da personagem deve servir ao conteÃºdo, sem inventar credenciais reais.",
+          "why": "O chamado prompt mestre Ã© apenas um texto-base reutilizÃ¡vel. Ele ajuda a lembrar decisÃµes, mas nÃ£o garante o mesmo rosto. Guarde tambÃ©m uma imagem de referÃªncia aprovada. Compare olhos, nariz, cabelo e roupa ao revisar variaÃ§Ãµes.",
+          "practice": "Monte uma ficha curta com cinco caracterÃ­sticas fixas e trÃªs que podem variar.",
+          "caution": "NÃ£o use o texto-base como prova de consistÃªncia; as imagens precisam ser comparadas."
         },
         {
-          "title": "Reutilize a referência no fluxo escolhido",
-          "concept": "No OpenArt, a documentação orienta partir de uma referência principal, preparar ângulos e salvar a personagem para reutilização. Isso evita depender somente de uma descrição nova a cada tentativa. Confira os controles e selecione a personagem salva quando o modo permitir.",
-          "why": "Uma folha de ângulos também pode conter diferenças. Revise cada vista antes de incorporá-la à biblioteca. Se o cabelo ou o rosto mudam, refaça essa imagem em vez de ensinar a variação errada ao fluxo seguinte. Para pessoa real, mantenha fotos próprias como comparação.",
-          "practice": "Continuação: salve a personagem no recurso disponível e teste uma cena nova com referência vinculada.",
-          "caution": "Se apenas escreveu a ficha, registre planejamento; personagem salva e cenas geradas são outras etapas."
+          "title": "Reutilize a referÃªncia no fluxo escolhido",
+          "concept": "No OpenArt, a documentaÃ§Ã£o orienta partir de uma referÃªncia principal, preparar Ã¢ngulos e salvar a personagem para reutilizaÃ§Ã£o. Isso evita depender somente de uma descriÃ§Ã£o nova a cada tentativa. Confira os controles e selecione a personagem salva quando o modo permitir.",
+          "why": "Uma folha de Ã¢ngulos tambÃ©m pode conter diferenÃ§as. Revise cada vista antes de incorporÃ¡-la Ã  biblioteca. Se o cabelo ou o rosto mudam, refaÃ§a essa imagem em vez de ensinar a variaÃ§Ã£o errada ao fluxo seguinte. Para pessoa real, mantenha fotos prÃ³prias como comparaÃ§Ã£o.",
+          "practice": "ContinuaÃ§Ã£o: salve a personagem no recurso disponÃ­vel e teste uma cena nova com referÃªncia vinculada.",
+          "caution": "Se apenas escreveu a ficha, registre planejamento; personagem salva e cenas geradas sÃ£o outras etapas."
         },
         {
           "title": "Menus ajudam a explicitar escolhas",
-          "concept": "No Higgsfield AI Influencer Studio, abra a criação de personagem e escolha os atributos disponíveis no painel Builder. Comece por poucas decisões visuais e gere uma proposta após conferir o custo. Salve a versão que melhor atende à função da personagem.",
-          "why": "Para este exercício, imagine uma alternativa a Nina: apresentadora de camisa azul e óculos verdes. É outra proposta, não uma continuação da identidade anterior. Detalhes particulares podem tornar o rosto reconhecível, mas não precisam virar caricatura nem depender de estereótipos.",
+          "concept": "No Higgsfield AI Influencer Studio, abra a criaÃ§Ã£o de personagem e escolha os atributos disponÃ­veis no painel Builder. Comece por poucas decisÃµes visuais e gere uma proposta apÃ³s conferir o custo. Salve a versÃ£o que melhor atende Ã  funÃ§Ã£o da personagem.",
+          "why": "Para este exercÃ­cio, imagine uma alternativa a Nina: apresentadora de camisa azul e Ã³culos verdes. Ã‰ outra proposta, nÃ£o uma continuaÃ§Ã£o da identidade anterior. Detalhes particulares podem tornar o rosto reconhecÃ­vel, mas nÃ£o precisam virar caricatura nem depender de estereÃ³tipos.",
           "practice": "Registre as escolhas visuais antes de editar a proposta.",
-          "caution": "Gerar por menus não significa ausência de decisões ou garantia de um rosto único."
+          "caution": "Gerar por menus nÃ£o significa ausÃªncia de decisÃµes ou garantia de um rosto Ãºnico."
         },
         {
-          "title": "Personagem salva não é o mesmo que identidade treinada",
-          "concept": "O Studio permite guardar personagens e encaminhá-los a outros recursos. Soul ID é um caminho distinto de identidade treinada com um conjunto de fotos. O guia consultado pede pelo menos vinte imagens de uma mesma identidade. Só planeje essa etapa depois de revisar a coerência do conjunto.",
-          "why": "Para uma personagem inventada, você precisa produzir e conferir as referências. Não misture rostos apenas para atingir a quantidade. A qualidade da seleção importa. Este curso não exige treinar Soul ID para fazer o primeiro vídeo; a comparação serve para escolher o próximo investimento.",
-          "practice": "Continuação opcional: compare uma cena com personagem salva e outra com identidade treinada, se fizer sentido para sua série.",
-          "caution": "Não declare identidade treinada quando apenas salvou uma proposta na biblioteca."
+          "title": "Personagem salva nÃ£o Ã© o mesmo que identidade treinada",
+          "concept": "O Studio permite guardar personagens e encaminhÃ¡-los a outros recursos. Soul ID Ã© um caminho distinto de identidade treinada com um conjunto de fotos. O guia consultado pede pelo menos vinte imagens de uma mesma identidade. SÃ³ planeje essa etapa depois de revisar a coerÃªncia do conjunto.",
+          "why": "Para uma personagem inventada, vocÃª precisa produzir e conferir as referÃªncias. NÃ£o misture rostos apenas para atingir a quantidade. A qualidade da seleÃ§Ã£o importa. Este curso nÃ£o exige treinar Soul ID para fazer o primeiro vÃ­deo; a comparaÃ§Ã£o serve para escolher o prÃ³ximo investimento.",
+          "practice": "ContinuaÃ§Ã£o opcional: compare uma cena com personagem salva e outra com identidade treinada, se fizer sentido para sua sÃ©rie.",
+          "caution": "NÃ£o declare identidade treinada quando apenas salvou uma proposta na biblioteca."
         },
         {
-          "title": "Quatro episódios, uma identidade",
-          "concept": "Planeje apresentação, dica, explicação e encerramento. Mantenha referência, voz e forma de falar. Troque apenas o assunto e o gesto necessário. Cada episódio deve ter uma mensagem curta que caiba no tempo ensaiado. Guarde texto e configuração junto do arquivo final.",
-          "why": "Na Oficina Clara, Nina se apresenta, mostra um pincel, explica uma escolha e convida a continuar. Isso organiza a série sem inventar um depoimento pessoal. Se usar sua versão digital, confira se a mensagem continua sendo algo que você realmente quer comunicar.",
-          "practice": "Continuação: produza os quatro episódios, revise cada um e compare a identidade entre eles.",
-          "caution": "Quatro cartões de roteiro são planejamento, não quatro vídeos concluídos."
+          "title": "Quatro episÃ³dios, uma identidade",
+          "concept": "Planeje apresentaÃ§Ã£o, dica, explicaÃ§Ã£o e encerramento. Mantenha referÃªncia, voz e forma de falar. Troque apenas o assunto e o gesto necessÃ¡rio. Cada episÃ³dio deve ter uma mensagem curta que caiba no tempo ensaiado. Guarde texto e configuraÃ§Ã£o junto do arquivo final.",
+          "why": "Na Oficina Clara, Nina se apresenta, mostra um pincel, explica uma escolha e convida a continuar. Isso organiza a sÃ©rie sem inventar um depoimento pessoal. Se usar sua versÃ£o digital, confira se a mensagem continua sendo algo que vocÃª realmente quer comunicar.",
+          "practice": "ContinuaÃ§Ã£o: produza os quatro episÃ³dios, revise cada um e compare a identidade entre eles.",
+          "caution": "Quatro cartÃµes de roteiro sÃ£o planejamento, nÃ£o quatro vÃ­deos concluÃ­dos."
         },
         {
-          "title": "Três testes deixam claro o que você aprendeu",
-          "concept": "Reúna o avatar falado do HeyGen, o teste de fala no Kling e a transferência de movimento com referência própria. Para cada um, registre entrada, configuração, custo, arquivo e revisão. Se um recurso faltou, marque indisponível ou pendente. Uma alternativa pode atender à mensagem, mas não comprova a mesma operação.",
-          "why": "Antes de compartilhar, assista no celular e confira texto, pronúncia, boca, mãos e identidade. Inclua uma identificação clara de personagem virtual quando for o caso. Separe os arquivos aprovados dos testes. O projeto está concluído quando as entregas escolhidas existem e foram revisadas.",
-          "practice": "Continuação necessária: execute as pendências de produção antes de apresentar o projeto como finalizado.",
-          "caution": "Reserve sessões adicionais para criar avatares, gerar, corrigir e montar. As práticas de dez minutos não incluem toda essa produção."
+          "title": "TrÃªs testes deixam claro o que vocÃª aprendeu",
+          "concept": "ReÃºna o avatar falado do HeyGen, o teste de fala no Kling e a transferÃªncia de movimento com referÃªncia prÃ³pria. Para cada um, registre entrada, configuraÃ§Ã£o, custo, arquivo e revisÃ£o. Se um recurso faltou, marque indisponÃ­vel ou pendente. Uma alternativa pode atender Ã  mensagem, mas nÃ£o comprova a mesma operaÃ§Ã£o.",
+          "why": "Antes de compartilhar, assista no celular e confira texto, pronÃºncia, boca, mÃ£os e identidade. Inclua uma identificaÃ§Ã£o clara de personagem virtual quando for o caso. Separe os arquivos aprovados dos testes. O projeto estÃ¡ concluÃ­do quando as entregas escolhidas existem e foram revisadas.",
+          "practice": "ContinuaÃ§Ã£o necessÃ¡ria: execute as pendÃªncias de produÃ§Ã£o antes de apresentar o projeto como finalizado.",
+          "caution": "Reserve sessÃµes adicionais para criar avatares, gerar, corrigir e montar. As prÃ¡ticas de dez minutos nÃ£o incluem toda essa produÃ§Ã£o."
         }
       ]
     }
