@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Método: TESTE-HUMANO.md v6. Personas: **Bia, 32, produtora de vídeo**, conhece arquivos e ediçêo; **Otávio, 59, instrutor de oficina**, usa celular e gravações básicas, iniciante em ferramentas de avatar. Cada um começa num intervalo de 15 minutos. Simulaçêo, nêo teste humano real.
 
-Li AGENTS.md, overview e o HTML integral das aulas 7–9; conferi práticas das aulas 2–6 para rastrear entradas. Inspecionei as imagens originais `assets/img/aula-7.webp`, `aula-8.webp`, `aula-9.webp` e capturas móveis `04`, `06`, `08` de cada aula em `/home/nmaldaner/projetos/output/curso-avatares-ia/mobile/`. Os controles/textos observados cabem na largura de 390px. Nêo acessei contas, gerei mídia nem validei recursos ao vivo; avalio compreensêo e execuçêo orientada pelo texto.
+Li AGENTS.md, overview e o HTML integral das aulas 7–9; conferi práticas das aulas 2–6 para rastrear entradas. Inspecionei as imagens originais `assets/img/aula-7.webp`, `aula-8.webp`, `aula-9.webp` e capturas móveis `04`, `06`, `08` de cada aula em `/home/nmaldaner/projetos/output/arckhe-curso-avatares-ia/mobile/`. Os controles/textos observados cabem na largura de 390px. Nêo acessei contas, gerei mídia nem validei recursos ao vivo; avalio compreensêo e execuçêo orientada pelo texto.
 
 ## Aula 7 — Escreva cinco pedidos literais para fala curta — 9,3/10
 

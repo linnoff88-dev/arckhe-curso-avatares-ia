@@ -1,6 +1,6 @@
 # Leitura simulada — Avatares IA, aulas 10–12
 
-Data: 25/09/2026. Personas: Bia, 32, produtora de vídeo; Otávio, 59, instrutor de oficina. Método TESTE-HUMANO.md da skill v6. Leitura dos HTML atuais, das imagens nativas aula-10.webp a aula-12.webp e das capturas de 390 px 03, 04, 05, 06, 08 e 09 de cada aula em output/curso-avatares-ia/mobile/. Nêo executei OpenArt, Higgsfield, treinamento, geraçêo ou exportaçêo. Trata-se de leitura simulada, nêo teste com pessoas reais. Nenhuma aula foi editada.
+Data: 25/09/2026. Personas: Bia, 32, produtora de vídeo; Otávio, 59, instrutor de oficina. Método TESTE-HUMANO.md da skill v6. Leitura dos HTML atuais, das imagens nativas aula-10.webp a aula-12.webp e das capturas de 390 px 03, 04, 05, 06, 08 e 09 de cada aula em output/arckhe-curso-avatares-ia/mobile/. Nêo executei OpenArt, Higgsfield, treinamento, geraçêo ou exportaçêo. Trata-se de leitura simulada, nêo teste com pessoas reais. Nenhuma aula foi editada.
 
 ## Aula 10 — Separe identidade fixa de contexto variável
 

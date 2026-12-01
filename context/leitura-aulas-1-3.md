@@ -1,6 +1,6 @@
 # Leitura simulada — Avatares IA, aulas 1–3
 
-Data: 25/09/2026. Personas: Bia, 32, produtora de vídeo; Otávio, 59, instrutor de oficina que usa celular, WhatsApp e chat. Método: TESTE-HUMANO.md da skill formato-curso-v6. Li o AGENTS.md, context/overview.md, os três HTML atuais e as três imagens nativas. Inspecionei as telas 03, 04, 05, 06 e 08 de cada aula em output/curso-avatares-ia/mobile/aula-N/, com largura de 390 px. Leitura simulada por agente, nêo teste com pessoas reais. Nêo usei contas de ferramentas, nêo gerei avatar nem testei captura de voz. Nêo editei o conteúdo.
+Data: 25/09/2026. Personas: Bia, 32, produtora de vídeo; Otávio, 59, instrutor de oficina que usa celular, WhatsApp e chat. Método: TESTE-HUMANO.md da skill formato-curso-v6. Li o AGENTS.md, context/overview.md, os três HTML atuais e as três imagens nativas. Inspecionei as telas 03, 04, 05, 06 e 08 de cada aula em output/arckhe-curso-avatares-ia/mobile/aula-N/, com largura de 390 px. Leitura simulada por agente, nêo teste com pessoas reais. Nêo usei contas de ferramentas, nêo gerei avatar nem testei captura de voz. Nêo editei o conteúdo.
 
 ## Aula 1 — Escolha quem apresenta e por qual caminho
 

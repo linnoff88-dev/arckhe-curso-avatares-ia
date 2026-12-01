@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo: `formato-curso-v6/references/TESTE-HUMANO.md`. Personas: **Bia, 32, produtora de vêÂ­deo**, com familiaridade de produêÂ§êÂ£o e pouca experiêÂªncia nesses serviêÂ§os; **OtêÂ¡vio, 59, instrutor de oficina**, usuêÂ¡rio de celular, WhatsApp e chat ocasional, sem vocabulêÂ¡rio têÂ©cnico de êÂ¡udio. Leitura simulada em intervalo de 15 minutos, nêÂ£o teste com pessoas reais.
 
-EvidêÂªncia: HTML completo das aulas 4ê¢â¬â6, contexto do projeto e trechos das aulas 1 e 3 para conferir dependêÂªncias. Capturas de 390 px inspecionadas com `view_image`: `output/curso-avatares-ia/mobile/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Foram observados texto, cartêÂµes, ilustraêÂ§êÂµes e prêÂ¡ticas. NêÂ£o usei conta de serviêÂ§o, nêÂ£o ouvi êÂ¡udio real do aluno e nêÂ£o gerei nem reproduzi vêÂ­deo. A avaliaêÂ§êÂ£o êÂ© da compreensêÂ£o e do percurso proposto, nêÂ£o da disponibilidade atual dos recursos externos ou da qualidade de uma execuêÂ§êÂ£o real.
+EvidêÂªncia: HTML completo das aulas 4ê¢â¬â6, contexto do projeto e trechos das aulas 1 e 3 para conferir dependêÂªncias. Capturas de 390 px inspecionadas com `view_image`: `output/arckhe-curso-avatares-ia/mobile/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Foram observados texto, cartêÂµes, ilustraêÂ§êÂµes e prêÂ¡ticas. NêÂ£o usei conta de serviêÂ§o, nêÂ£o ouvi êÂ¡udio real do aluno e nêÂ£o gerei nem reproduzi vêÂ­deo. A avaliaêÂ§êÂ£o êÂ© da compreensêÂ£o e do percurso proposto, nêÂ£o da disponibilidade atual dos recursos externos ou da qualidade de uma execuêÂ§êÂ£o real.
 
 ## Aula 4 ê¢â¬â Escolha a voz pelo êÂ¡udio que vocêÂª ouviu
 
