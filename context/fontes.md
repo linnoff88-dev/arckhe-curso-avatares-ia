@@ -17,4 +17,4 @@
 - Higgsfield: Soul ID: https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-create-and-use-a-soul-id-character
 - MiniMax: catêÂ¡logo de recursos: https://platform.minimax.io/subscribe/token-plan?tab=api-enterprise
 
-Guias HeyGen divergem em combinaêÂ§êÂµes de Photo Avatar e Avatar V; o curso nêÂ£o universaliza essa combinaêÂ§êÂ£o e orienta verificar tipo de visual e modo na conta. Guias Grok de integraêÂ§êÂ£o nêÂ£o sêÂ£o tratados como prova da interface do aplicativo. ARCKHêVOX êÂ© alternativa supervisionada de instalaêÂ§êÂ£o local, nêÂ£o um serviêÂ§o pêÂºblico presumido.
+Guias HeyGen divergem em combinaêÂ§êÂµes de Photo Avatar e Avatar V; o curso nêÂ£o universaliza essa combinaêÂ§êÂ£o e orienta verificar tipo de visual e modo na conta. Guias Grok de integraêÂ§êÂ£o nêÂ£o sêÂ£o tratados como prova da interface do aplicativo. ARCKHÉVOX êÂ© alternativa supervisionada de instalaêÂ§êÂ£o local, nêÂ£o um serviêÂ§o pêÂºblico presumido.
