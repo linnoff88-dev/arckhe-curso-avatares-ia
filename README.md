@@ -27,7 +27,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-avatares-ia/cursos/292-avatares-lip-sync-e-motion-control-v6-2/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-avatares-ia/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-avatares-ia/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-avatares-ia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-avatares-ia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-avatares-ia/)
 <!-- /arckhe-backlink:v1 -->
